@@ -65,3 +65,8 @@
 5. **Create a kit:** Equip the gear you want, then `/duel kit create pvp`
 6. **Set icons (optional):** Hold an item and run `/duel arena seticon myarena` or `/duel kit seticon pvp`
 7. **Duel!** Open the menu with `/duel` — challenge a player, check your stats, or join the matchmaking queue
+
+##More
+
+[**Build from Source**](https://github.com/nuroso000/EpicDuels/wiki/Build-from-Souce)
+[**License & Usage**](https://github.com/nuroso000/EpicDuels/wiki/License-&-Usage)
