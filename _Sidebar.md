@@ -10,4 +10,4 @@ Thank you for using EpicDuels.
   </a>
 
 
-![](<a href="https://ibb.co/Jj10mZWQ"><img src="https://i.ibb.co/8gCTNknc/Download-removebg-preview-1.png" alt="Download-removebg-preview-1" border="0"></a>)
+<a href="https://ibb.co/Jj10mZWQ"><img src="https://i.ibb.co/8gCTNknc/Download-removebg-preview-1.png" alt="Download-removebg-preview-1" border="0"></a>
