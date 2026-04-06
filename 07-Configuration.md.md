@@ -117,7 +117,8 @@ arenas:
 
 ### Manual Editing
 
-⚠️ **Caution:** Errors in this file can cause problems. Use commands instead!
+> [!CAUTION]
+> Errors in this file can cause problems. Use commands instead!
 
 ```bash
 /duel arena create myarena
@@ -159,7 +160,8 @@ kits:
 
 ### Manual Editing
 
-⚠️ **Not Recommended:** Use commands instead:
+> [!CAUTION]
+> Use commands instead:
 
 ```bash
 /duel kit create my_kit
