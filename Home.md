@@ -68,4 +68,4 @@
 
 ## More
 
-[**Build from Source**](https://github.com/nuroso000/EpicDuels/wiki/Build-from-Souce)|[**License & Usage**](https://github.com/nuroso000/EpicDuels/wiki/License-&-Usage)
+[**Build from Source**](https://github.com/nuroso000/EpicDuels/wiki/Build-from-Souce) | [**License & Usage**](https://github.com/nuroso000/EpicDuels/wiki/License-&-Usage)
